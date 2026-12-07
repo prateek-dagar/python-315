@@ -27,3 +27,5 @@ Directory: [`part1_syntax_ergonomics/`](part1_syntax_ergonomics)
 | [`03_frozendict.py`](part1_syntax_ergonomics/03_frozendict.py) | Built-in `frozendict` (PEP 814) in `set()`, `MappingProxyType`, and `@lru_cache` | `.venv/3.15.0/bin/python part1_syntax_ergonomics/03_frozendict.py` |
 | [`04_sentinel.py`](part1_syntax_ergonomics/04_sentinel.py) | Built-in `sentinel()` for optional args, `queue.Queue` poison pills & `pickle` | `.venv/3.15.0/bin/python part1_syntax_ergonomics/04_sentinel.py` |
 | [`benchmark_part1.py`](part1_syntax_ergonomics/benchmark_part1.py) | Unified time & memory benchmarks comparing Python 3.13.5 vs. 3.15.0 | `.venv/3.15.0/bin/python part1_syntax_ergonomics/benchmark_part1.py` |
+| [`baseline_benchmarks.py`](part1_syntax_ergonomics/baseline_benchmarks.py) | Shared pre-3.15 baseline functions reused by `benchmark_part1.py` | `.venv/3.13.5/bin/python part1_syntax_ergonomics/baseline_benchmarks.py` |
+| [`tables/`](part1_syntax_ergonomics/tables) | Rendered 2x PNG benchmark tables for the Medium article | — |
